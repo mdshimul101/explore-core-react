@@ -1,0 +1,15 @@
+.country {
+    border : 2px solid salmon;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+    transition: box-shadow 300ms, border-color 300ms;
+}
+.visited-country {
+    border-color: rgb(129, 164, 129);
+    box-shadow: 0 0 10px rgb(129, 164, 129);
+}
+.country:hover {
+    border-color: skyblue;
+    box-shadow: 0 0 10px skyblue;
+}

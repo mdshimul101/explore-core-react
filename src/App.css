@@ -1,0 +1,23 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card {
+  padding: 1.5em;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  transition: box-shadow 300ms, border-color 300ms;
+}
+.user-card {
+  margin: 10px;
+  padding: 1.5em;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  transition: box-shadow 300ms, border-color 300ms;
+}
+
+
+

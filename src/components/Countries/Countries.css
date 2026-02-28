@@ -1,0 +1,10 @@
+.countries {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.text-left {
+    text-align: left;
+    padding-left: 20px;
+}
